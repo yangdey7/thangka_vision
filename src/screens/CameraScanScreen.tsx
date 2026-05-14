@@ -1,8 +1,8 @@
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
+import { CameraView, useCameraPermissions } from 'expo-camera';
 import { Camera as CameraIcon, ImagePlus } from 'lucide-react-native';
 import { useRef, useState } from 'react';
 import { ActivityIndicator, Alert, StyleSheet, Text, View } from 'react-native';
-import { Camera, useCameraDevice, useCameraPermission } from 'react-native-vision-camera';
 
 import { AppButton } from '../components/AppButton';
 import { Screen } from '../components/Screen';
@@ -15,9 +15,8 @@ type Props = NativeStackScreenProps<RootStackParamList, 'CameraScan'>;
 
 export function CameraScanScreen({ navigation }: Props) {
   const colors = useAppColors();
-  const camera = useRef<Camera>(null);
-  const device = useCameraDevice('back');
-  const { hasPermission, requestPermission } = useCameraPermission();
+  const camera = useRef<CameraView>(null);
+  const [permission, requestPermission] = useCameraPermissions();
   const [loading, setLoading] = useState(false);
   const addPrediction = useAppStore((state) => state.addPrediction);
   const threshold = useAppStore((state) => state.lowConfidenceThreshold);
@@ -29,8 +28,12 @@ export function CameraScanScreen({ navigation }: Props) {
 
     setLoading(true);
     try {
-      const photo = await camera.current.takePhoto({ flash: 'off' });
-      const uri = photo.path.startsWith('file://') ? photo.path : `file://${photo.path}`;
+      const photo = await camera.current.takePictureAsync({ quality: 0.9 });
+      if (!photo?.uri) {
+        throw new Error('No photo URI returned');
+      }
+
+      const uri = photo.uri;
       const prediction = await classifyThangka(uri, threshold);
       addPrediction(prediction);
       navigation.replace('Result', { prediction });
@@ -41,7 +44,7 @@ export function CameraScanScreen({ navigation }: Props) {
     }
   }
 
-  if (!hasPermission) {
+  if (!permission?.granted) {
     return (
       <Screen contentStyle={styles.center}>
         <CameraIcon color={colors.primary} size={42} />
@@ -54,19 +57,10 @@ export function CameraScanScreen({ navigation }: Props) {
     );
   }
 
-  if (!device) {
-    return (
-      <Screen contentStyle={styles.center}>
-        <Text style={[styles.title, { color: colors.text }]}>No camera available</Text>
-        <AppButton label="Upload Instead" icon={ImagePlus} onPress={() => navigation.replace('UploadImage')} />
-      </Screen>
-    );
-  }
-
   return (
     <Screen scroll={false} contentStyle={styles.full}>
       <View style={[styles.cameraFrame, { borderColor: colors.border }]}>
-        <Camera ref={camera} style={StyleSheet.absoluteFill} device={device} isActive={!loading} photo />
+        <CameraView ref={camera} style={StyleSheet.absoluteFill} facing="back" />
         <View style={[styles.guide, { borderColor: colors.secondary }]} />
       </View>
       <View style={styles.controls}>

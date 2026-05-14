@@ -1,8 +1,8 @@
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
+import * as ImagePicker from 'expo-image-picker';
 import { ImagePlus } from 'lucide-react-native';
 import { useState } from 'react';
 import { ActivityIndicator, Alert, StyleSheet, Text } from 'react-native';
-import { launchImageLibrary } from 'react-native-image-picker';
 
 import { AppButton } from '../components/AppButton';
 import { InfoCard } from '../components/InfoCard';
@@ -21,13 +21,19 @@ export function UploadImageScreen({ navigation }: Props) {
   const threshold = useAppStore((state) => state.lowConfidenceThreshold);
 
   async function pickImage() {
-    const result = await launchImageLibrary({
-      mediaType: 'photo',
-      selectionLimit: 1,
+    const permission = await ImagePicker.requestMediaLibraryPermissionsAsync();
+    if (!permission.granted) {
+      Alert.alert('Photo access required', 'Allow photo access to classify saved Thangka images.');
+      return;
+    }
+
+    const result = await ImagePicker.launchImageLibraryAsync({
+      mediaTypes: ImagePicker.MediaTypeOptions.Images,
+      allowsMultipleSelection: false,
       quality: 0.9,
     });
 
-    const uri = result.assets?.[0]?.uri;
+    const uri = result.canceled ? undefined : result.assets[0]?.uri;
     if (!uri) {
       return;
     }

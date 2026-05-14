@@ -34,12 +34,24 @@ src/
 
 ```bash
 npm install
-npm run prebuild
 ```
 
-The app uses native modules and should be run with a dev client or native build, not Expo Go.
+## Test with Expo Go
+
+Expo Go mode is intended for UI, navigation, camera, upload, favorites, history, and metadata testing. It uses a deterministic mock classifier because Expo Go cannot load custom TensorFlow Lite native modules.
 
 ```bash
+npm run start
+```
+
+Scan the QR code with Expo Go.
+
+## Test Real TFLite Inference
+
+Real offline model inference requires a native development build.
+
+```bash
+npm run prebuild
 npm run android
 npm run ios
 ```
@@ -83,9 +95,9 @@ Before implementation testing on Android and iOS:
 
 ## Inference Notes
 
-`src/services/inferenceService.ts` resizes input images to `224 x 224`, decodes the generated JPEG locally, normalizes RGB values to `0..1`, loads the TensorFlow Lite model, and calls `model.run`.
+`src/services/inferenceService.ts` currently runs the Expo Go mock classifier so the app can be tested without a native build. Restore the native TFLite inference path for production development builds.
 
-For higher camera throughput, a VisionCamera frame processor can replace the JavaScript JPEG decode path later. The current path is simpler and works for scan/upload classification flows.
+For production, use `react-native-fast-tflite` with resized `224 x 224` RGB tensors normalized to `0..1`. A VisionCamera frame processor can improve camera throughput later.
 
 ## Validation
 
