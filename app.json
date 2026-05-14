@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "ThangkaVision",
+    "slug": "thangka-vision",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "thangkavision",
+    "assetBundlePatterns": [
+      "src/assets/**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.thangkavision.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "ThangkaVision uses the camera to scan Thangka images for offline recognition.",
+        "NSPhotoLibraryUsageDescription": "ThangkaVision uses your photo library so you can classify saved Thangka images."
+      }
+    },
+    "android": {
+      "package": "com.thangkavision.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "react-native-vision-camera"
+    ],
+    "extra": {
+      "modelInputSize": 224,
+      "modelFile": "src/assets/models/thangka_model.tflite"
+    }
+  }
+}

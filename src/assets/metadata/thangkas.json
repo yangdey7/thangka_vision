@@ -1,0 +1,222 @@
+[
+  {
+    "id": "Amitabha",
+    "name": "Amitabha Buddha",
+    "description": "Amitabha is the Buddha of Infinite Light, associated with compassion, wisdom, and the western pure land of Sukhavati.",
+    "symbolism": "His red color and meditative posture suggest boundless light, contemplation, and the aspiration for liberation.",
+    "historical_context": "Amitabha devotion is important across Mahayana and Vajrayana traditions, including Himalayan Buddhist practice.",
+    "associated_deity": "Amitabha",
+    "tradition": "Mahayana and Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["amitabha", "infinite light", "pure land", "buddha"]
+  },
+  {
+    "id": "Avalokitesvara",
+    "name": "Avalokitesvara",
+    "description": "Avalokitesvara, also known as Chenrezig, is the Bodhisattva of compassion.",
+    "symbolism": "Multiple arms and eyes express limitless compassion and the ability to help beings in many ways.",
+    "historical_context": "Avalokitesvara is one of the most beloved figures in Himalayan Buddhism and is linked to the mantra Om Mani Padme Hum.",
+    "associated_deity": "Chenrezig",
+    "tradition": "Mahayana and Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, Nepal",
+    "keywords": ["chenrezig", "compassion", "avalokitesvara", "bodhisattva"]
+  },
+  {
+    "id": "Bhaisajyaguru",
+    "name": "Bhaisajyaguru",
+    "description": "Bhaisajyaguru, the Medicine Buddha, is associated with healing, clarity, and relief from suffering.",
+    "symbolism": "His lapis-blue body, medicine bowl, and healing plant represent restored balance and awakened wisdom.",
+    "historical_context": "Medicine Buddha practices are used throughout Buddhist cultures for healing rituals and compassionate care.",
+    "associated_deity": "Medicine Buddha",
+    "tradition": "Mahayana and Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, East Asia",
+    "keywords": ["medicine", "healing", "blue buddha", "bhaisajyaguru"]
+  },
+  {
+    "id": "BuddhaShakyamuni",
+    "name": "Buddha Shakyamuni",
+    "description": "Buddha Shakyamuni is the historical Buddha who taught the path to awakening.",
+    "symbolism": "The earth-touching gesture recalls his enlightenment and his victory over inner obstacles.",
+    "historical_context": "Images of Shakyamuni are central to Buddhist temples, teaching halls, and devotional practice.",
+    "associated_deity": "Shakyamuni Buddha",
+    "tradition": "Buddhism",
+    "region": "South Asia, Tibet, Bhutan, Himalayan regions",
+    "keywords": ["buddha", "shakyamuni", "enlightenment", "teacher"]
+  },
+  {
+    "id": "Dhritashtra_East",
+    "name": "Dhritarashtra, Guardian King of the East",
+    "description": "Dhritarashtra is one of the Four Guardian Kings who protects the eastern direction.",
+    "symbolism": "He is often shown holding a stringed instrument, symbolizing harmony and protection through sacred sound.",
+    "historical_context": "The Four Guardian Kings commonly appear in monastery entrance areas as protectors of Buddhist teachings.",
+    "associated_deity": "Dhritarashtra",
+    "tradition": "Buddhist protector tradition",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["guardian king", "east", "protector", "dhritarashtra"]
+  },
+  {
+    "id": "GreenTara",
+    "name": "Green Tara",
+    "description": "Green Tara is a female Bodhisattva associated with compassion, protection, and swift enlightened activity.",
+    "symbolism": "Her green color represents active compassion, while her extended leg shows readiness to help beings immediately.",
+    "historical_context": "Green Tara practices are widespread in Vajrayana Buddhism and are often used for protection and removal of obstacles.",
+    "associated_deity": "Tara",
+    "tradition": "Tibetan Buddhism",
+    "region": "Tibet, Bhutan, Nepal",
+    "keywords": ["compassion", "tara", "protection", "buddhism"]
+  },
+  {
+    "id": "Mahakala",
+    "name": "Mahakala",
+    "description": "Mahakala is a wrathful protector associated with removing obstacles and guarding Buddhist practice.",
+    "symbolism": "His fierce expression, flames, and ritual implements symbolize the transformation of ignorance and harmful forces.",
+    "historical_context": "Mahakala is widely represented in Vajrayana monasteries and ritual practices.",
+    "associated_deity": "Mahakala",
+    "tradition": "Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["mahakala", "protector", "wrathful", "obstacles"]
+  },
+  {
+    "id": "Maitreya",
+    "name": "Maitreya",
+    "description": "Maitreya is the future Buddha, associated with loving-kindness and the promise of future awakening.",
+    "symbolism": "His seated posture and princely ornaments often express readiness to descend and teach in a future age.",
+    "historical_context": "Maitreya has long been venerated across Buddhist cultures as a symbol of hope and continuity of the Dharma.",
+    "associated_deity": "Maitreya",
+    "tradition": "Mahayana and Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, Asia",
+    "keywords": ["maitreya", "future buddha", "loving kindness"]
+  },
+  {
+    "id": "Manjushri",
+    "name": "Manjushri",
+    "description": "Manjushri is the Bodhisattva of wisdom, learning, and clear insight.",
+    "symbolism": "His sword cuts through ignorance, while the scripture represents perfect wisdom.",
+    "historical_context": "Manjushri is important for students, scholars, and practitioners seeking clarity and understanding.",
+    "associated_deity": "Manjushri",
+    "tradition": "Mahayana and Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, Nepal, East Asia",
+    "keywords": ["manjushri", "wisdom", "sword", "learning"]
+  },
+  {
+    "id": "Milerapa",
+    "name": "Milarepa",
+    "description": "Milarepa was a great Tibetan yogi and poet known for intense meditation and songs of realization.",
+    "symbolism": "His hand cupped to the ear suggests listening to or singing spiritual songs from direct experience.",
+    "historical_context": "Milarepa is an important figure in the Kagyu tradition and a famous example of transformation through practice.",
+    "associated_deity": "Milarepa",
+    "tradition": "Kagyu Tibetan Buddhism",
+    "region": "Tibet, Himalayan regions",
+    "keywords": ["milarepa", "yogi", "poet", "kagyu"]
+  },
+  {
+    "id": "Padmasambhava",
+    "name": "Padmasambhava",
+    "description": "Padmasambhava, also known as Guru Rinpoche, is revered for establishing Vajrayana Buddhism across the Himalayan region.",
+    "symbolism": "His lotus hat, vajra, skull cup, and khatvanga staff symbolize enlightened method, wisdom, transformation, and accomplishment.",
+    "historical_context": "Guru Rinpoche is central to Bhutanese spiritual heritage and is closely associated with sacred sites such as Paro Taktsang.",
+    "associated_deity": "Guru Rinpoche",
+    "tradition": "Nyingma and Bhutanese Vajrayana Buddhism",
+    "region": "Bhutan, Tibet, Himalayan regions",
+    "keywords": ["padmasambhava", "guru", "rinpoche", "vajrayana", "bhutan"]
+  },
+  {
+    "id": "Samantabhadra",
+    "name": "Samantabhadra",
+    "description": "Samantabhadra represents primordial purity, awakened awareness, and the vast nature of enlightenment.",
+    "symbolism": "In Dzogchen contexts, his unclothed blue form symbolizes reality free from conceptual coverings.",
+    "historical_context": "Samantabhadra is especially important in Nyingma and Dzogchen teachings.",
+    "associated_deity": "Kuntuzangpo",
+    "tradition": "Nyingma and Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["samantabhadra", "dzogchen", "primordial", "awareness"]
+  },
+  {
+    "id": "VaishravanaNorth",
+    "name": "Vaishravana, Guardian King of the North",
+    "description": "Vaishravana is the northern Guardian King and a protector associated with prosperity and guardianship.",
+    "symbolism": "He is often shown with a victory banner or jewel-spitting mongoose, symbolizing protection and abundance.",
+    "historical_context": "Vaishravana appears widely in Himalayan Buddhist art as one of the Four Guardian Kings.",
+    "associated_deity": "Vaishravana",
+    "tradition": "Buddhist protector tradition",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["guardian king", "north", "vaishravana", "prosperity"]
+  },
+  {
+    "id": "Vajrapani",
+    "name": "Vajrapani",
+    "description": "Vajrapani embodies enlightened power and the energy that protects Buddhist teachings.",
+    "symbolism": "The vajra in his hand represents indestructible wisdom, while his wrathful posture symbolizes protection from ignorance.",
+    "historical_context": "Vajrapani appears in many Himalayan temples as a protector and a manifestation of awakened strength.",
+    "associated_deity": "Vajrapani",
+    "tradition": "Vajrayana Buddhism",
+    "region": "Himalayan regions",
+    "keywords": ["vajra", "protector", "power", "wrathful"]
+  },
+  {
+    "id": "Vajrasattva",
+    "name": "Vajrasattva",
+    "description": "Vajrasattva is associated with purification, confession, and restoration of spiritual commitments.",
+    "symbolism": "The vajra and bell symbolize method and wisdom united in purified awareness.",
+    "historical_context": "Vajrasattva practice is central in Vajrayana preliminary practices and purification rituals.",
+    "associated_deity": "Vajrasattva",
+    "tradition": "Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["vajrasattva", "purification", "vajra", "bell"]
+  },
+  {
+    "id": "Virudhaka_South",
+    "name": "Virudhaka, Guardian King of the South",
+    "description": "Virudhaka is the southern Guardian King, associated with protection and growth.",
+    "symbolism": "He is commonly shown holding a sword, symbolizing the defense of the Dharma.",
+    "historical_context": "As one of the Four Guardian Kings, Virudhaka is often shown in temple and monastery protective imagery.",
+    "associated_deity": "Virudhaka",
+    "tradition": "Buddhist protector tradition",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["guardian king", "south", "virudhaka", "sword"]
+  },
+  {
+    "id": "Virupaksha_West",
+    "name": "Virupaksha, Guardian King of the West",
+    "description": "Virupaksha is the western Guardian King, connected with watchfulness and protection.",
+    "symbolism": "He is often depicted with a stupa or serpent, symbolizing guardianship and careful awareness.",
+    "historical_context": "Virupaksha appears with the other Guardian Kings near thresholds and sacred entrances.",
+    "associated_deity": "Virupaksha",
+    "tradition": "Buddhist protector tradition",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["guardian king", "west", "virupaksha", "protector"]
+  },
+  {
+    "id": "WhiteTara",
+    "name": "White Tara",
+    "description": "White Tara represents compassion, long life, healing, and serenity.",
+    "symbolism": "Her seven eyes symbolize watchful compassion and the ability to perceive suffering in all realms.",
+    "historical_context": "White Tara is frequently invoked in long-life practices for teachers, family members, and communities.",
+    "associated_deity": "Tara",
+    "tradition": "Tibetan Buddhism",
+    "region": "Himalayan regions",
+    "keywords": ["tara", "long life", "healing", "compassion"]
+  },
+  {
+    "id": "Zambhala",
+    "name": "Zambhala",
+    "description": "Zambhala is associated with prosperity, generosity, and the resources needed to support Dharma practice.",
+    "symbolism": "His jewel-spitting mongoose and full form symbolize abundance used for beneficial purposes.",
+    "historical_context": "Zambhala practices are found in Vajrayana Buddhism and are connected with generosity and protection from poverty.",
+    "associated_deity": "Zambhala",
+    "tradition": "Vajrayana Buddhism",
+    "region": "Tibet, Bhutan, Himalayan regions",
+    "keywords": ["zambhala", "wealth", "prosperity", "generosity"]
+  },
+  {
+    "id": "Zhabdrung_Ngawang_Namgyel",
+    "name": "Zhabdrung Ngawang Namgyel",
+    "description": "Zhabdrung Ngawang Namgyel unified Bhutan and is a foundational religious and historical figure in Bhutanese identity.",
+    "symbolism": "His monastic robes and authoritative posture reflect spiritual leadership, state formation, and the Drukpa tradition.",
+    "historical_context": "Zhabdrung established the dual system of governance and shaped Bhutan's religious, cultural, and political history.",
+    "associated_deity": "Zhabdrung Ngawang Namgyel",
+    "tradition": "Drukpa Kagyu and Bhutanese Buddhism",
+    "region": "Bhutan",
+    "keywords": ["zhabdrung", "bhutan", "drukpa", "ngawang namgyel"]
+  }
+]
