@@ -2,8 +2,6 @@
 
 ThangkaVision is a mobile guide to Bhutanese and Tibetan thangka paintings. Explore 20 figures in the glossary and learn how artists use color, posture, gestures, and objects to convey meaning.
 
-> [!IMPORTANT]
-> **Image recognition is simulated.** Every scan displays **72% confidence**. Both Expo Go and native builds choose a sample result based on the image’s file path. You can test the full workflow, but the result cannot identify the figure in your photo.
 
 ## Explore the app
 
